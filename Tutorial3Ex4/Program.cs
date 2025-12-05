@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using Internal;
 
 namespace Tutorial3Ex4
 {
@@ -7,9 +8,11 @@ namespace Tutorial3Ex4
     {
         static void Main(string[] args)
         {
-            List<int> numbers = new List<int>() { 10, 20, 30, 40, 50 };
+            List<int> numbers = new List<int>() { 5, 15, 25, 35, 45 };
 
-            Console.WriteLine("Numbers in the list:");
+
+            Console.WriteLine("This is my updated version for practice.");
+
             foreach (int n in numbers)
             {
                 Console.WriteLine(n);
