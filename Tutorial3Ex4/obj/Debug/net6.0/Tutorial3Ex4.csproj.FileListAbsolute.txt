@@ -1,0 +1,15 @@
+/Users/diwashdhakal/Projects/Tutorial3Ex4/Tutorial3Ex4/bin/Debug/net6.0/Tutorial3Ex4
+/Users/diwashdhakal/Projects/Tutorial3Ex4/Tutorial3Ex4/bin/Debug/net6.0/Tutorial3Ex4.deps.json
+/Users/diwashdhakal/Projects/Tutorial3Ex4/Tutorial3Ex4/bin/Debug/net6.0/Tutorial3Ex4.runtimeconfig.json
+/Users/diwashdhakal/Projects/Tutorial3Ex4/Tutorial3Ex4/bin/Debug/net6.0/Tutorial3Ex4.dll
+/Users/diwashdhakal/Projects/Tutorial3Ex4/Tutorial3Ex4/bin/Debug/net6.0/Tutorial3Ex4.pdb
+/Users/diwashdhakal/Projects/Tutorial3Ex4/Tutorial3Ex4/obj/Debug/net6.0/Tutorial3Ex4.csproj.AssemblyReference.cache
+/Users/diwashdhakal/Projects/Tutorial3Ex4/Tutorial3Ex4/obj/Debug/net6.0/Tutorial3Ex4.GeneratedMSBuildEditorConfig.editorconfig
+/Users/diwashdhakal/Projects/Tutorial3Ex4/Tutorial3Ex4/obj/Debug/net6.0/Tutorial3Ex4.AssemblyInfoInputs.cache
+/Users/diwashdhakal/Projects/Tutorial3Ex4/Tutorial3Ex4/obj/Debug/net6.0/Tutorial3Ex4.AssemblyInfo.cs
+/Users/diwashdhakal/Projects/Tutorial3Ex4/Tutorial3Ex4/obj/Debug/net6.0/Tutorial3Ex4.csproj.CoreCompileInputs.cache
+/Users/diwashdhakal/Projects/Tutorial3Ex4/Tutorial3Ex4/obj/Debug/net6.0/Tutorial3Ex4.dll
+/Users/diwashdhakal/Projects/Tutorial3Ex4/Tutorial3Ex4/obj/Debug/net6.0/refint/Tutorial3Ex4.dll
+/Users/diwashdhakal/Projects/Tutorial3Ex4/Tutorial3Ex4/obj/Debug/net6.0/Tutorial3Ex4.pdb
+/Users/diwashdhakal/Projects/Tutorial3Ex4/Tutorial3Ex4/obj/Debug/net6.0/Tutorial3Ex4.genruntimeconfig.cache
+/Users/diwashdhakal/Projects/Tutorial3Ex4/Tutorial3Ex4/obj/Debug/net6.0/ref/Tutorial3Ex4.dll
